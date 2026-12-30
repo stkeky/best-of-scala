@@ -420,6 +420,10 @@ projects:
       github_id: oyvindberg/bleep
       category: development-cycle
       labels: [scala3]
+    - name: deder
+      github_id: sake92/deder
+      category: development-cycle
+      labels: [scala3]
     - name: sbt-jmh
       github_id: sbt/sbt-jmh
       category: sbt
