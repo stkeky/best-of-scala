@@ -10,35 +10,35 @@
 
 <p align="center">
     <a href="https://best-of.org" title="Best-of Badge"><img src="http://bit.ly/3o3EHNN"></a>
-    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-8-blue.svg?color=5ac4bf"></a>
+    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-0-blue.svg?color=5ac4bf"></a>
     <a href="#Contribution" title="Contributions are welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
     <a href="https://github.com/stkeky/best-of-scala/releases" title="Best-of Updates"><img src="https://img.shields.io/github/release-date/stkeky/best-of-scala?color=green&label=updated"></a>
 </p>
 
-This curated list contains 8 awesome open-source projects with a total of 12K stars grouped into 22 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/stkeky/best-of-scala/issues/new/choose), submit a [pull request](https://github.com/stkeky/best-of-scala/pulls), or directly edit the [projects.yaml](https://github.com/stkeky/best-of-scala/edit/main/projects.yaml). Contributions are very welcome!
+This curated list contains 0 awesome open-source projects with a total of 0 stars grouped into 22 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/stkeky/best-of-scala/issues/new/choose), submit a [pull request](https://github.com/stkeky/best-of-scala/pulls), or directly edit the [projects.yaml](https://github.com/stkeky/best-of-scala/edit/main/projects.yaml). Contributions are very welcome!
 
 > 🧙‍♂️  Discover other [best-of lists](https://best-of.org) or [create your own](https://github.com/best-of-lists/best-of/blob/main/create-best-of-list.md).
 
 ## Contents
 
-- [Development Cycle](#development-cycle) _1 projects_
+- [Development Cycle](#development-cycle) _0 projects_
 - [Database Clients](#database-clients) _0 projects_
 - [JSON](#json) _0 projects_
-- [Web Frameworks](#web-frameworks) _1 projects_
+- [Web Frameworks](#web-frameworks) _0 projects_
 - [File Processing](#file-processing) _0 projects_
-- [SBT Plugins](#sbt-plugins) _1 projects_
+- [SBT Plugins](#sbt-plugins) _0 projects_
 - [Toolkits, Extensions & Ecosystems](#toolkits-extensions--ecosystems) _0 projects_
 - [Media Processing](#media-processing) _0 projects_
 - [Dependency Injection](#dependency-injection) _0 projects_
-- [HTTP](#http) _1 projects_
-- [Testing](#testing) _1 projects_
-- [Security](#security) _1 projects_
+- [HTTP](#http) _0 projects_
+- [Testing](#testing) _0 projects_
+- [Security](#security) _0 projects_
 - [Data Handling](#data-handling) _0 projects_
 - [Parsers](#parsers) _0 projects_
-- [Reactive Programming](#reactive-programming) _1 projects_
+- [Reactive Programming](#reactive-programming) _0 projects_
 - [Development Environment](#development-environment) _0 projects_
 - [Templating Engines](#templating-engines) _0 projects_
-- [Business Intelligence](#business-intelligence) _1 projects_
+- [Business Intelligence](#business-intelligence) _0 projects_
 - [Big Data](#big-data) _0 projects_
 - [Distributed](#distributed) _0 projects_
 - [ScalaJS](#scalajs) _0 projects_
@@ -72,10 +72,6 @@ This curated list contains 8 awesome open-source projects with a total of 12K st
 
 _Tools for compiling, testing, packaging, formatting, linting, ... your Scala code_
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/archived-codacy/codacy-scalameta">codacy-scalameta</a></b> (🥇8 ·  ⭐ 36) - Codacy tool for Scalameta. <code>❗Unlicensed</code>
-</details>
 <br>
 
 ## Database Clients
@@ -98,10 +94,6 @@ _Libraries that handle JSON format._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/fomkin/korolev">korolev</a></b> (🥇16 ·  ⭐ 570 · 💀) - Single Page Applications running on the server side. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code><img src="https://scalac.io/wp-content/uploads/2021/02/image-125-1.svg" style="display:inline;" width="13" height="13"></code> <code><img src="https://www.scala-js.org/assets/img/scala-js-logo.svg" style="display:inline;" width="13" height="13"></code>
-</details>
 <br>
 
 ## File Processing
@@ -116,14 +108,6 @@ _Libraries that handle common file formats including YAML, CSV, etc._
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
-<details><summary><b><a href="https://github.com/albuch/sbt-dependency-check">sbt-dependency-check</a></b> (🥇13 ·  ⭐ 270 · 💤) - SBT Plugin for OWASP DependencyCheck. Monitor your.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/albuch/sbt-dependency-check) (👨‍💻 19 · 🔀 44 · ⏱️ 11.10.2025):
-
-	```
-	git clone https://github.com/albuch/sbt-dependency-check
-	```
-</details>
 <br>
 
 ## Toolkits, Extensions & Ecosystems
@@ -154,10 +138,6 @@ _Libraries for audio, image, and video handling and processing_
 
 _HTTP clients and servers_
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/scalaj/scalaj-http">scalaj-http</a></b> (🥇13 ·  ⭐ 960 · 💀) - Simple scala wrapper for HttpURLConnection. OAuth included. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
 <br>
 
 ## Testing
@@ -166,10 +146,6 @@ _HTTP clients and servers_
 
 _Libraries and frameworks for various types of code testing_
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/disneystreaming/weaver-test">weaver-test</a></b> (🥇12 ·  ⭐ 440 · 💤) - A test framework that runs everything in parallel. <code>❗Unlicensed</code> <code><img src="https://scalac.io/wp-content/uploads/2021/02/image-125-1.svg" style="display:inline;" width="13" height="13"></code> <code><img src="https://www.scala-js.org/assets/img/scala-js-logo.svg" style="display:inline;" width="13" height="13"></code>
-</details>
 <br>
 
 ## Security
@@ -178,10 +154,6 @@ _Libraries and frameworks for various types of code testing_
 
 _Libraries for security, authentication, and cryptography_
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/softwaremill/akka-http-session">akka-http-session</a></b> (🥇15 ·  ⭐ 440 · 💀) - Web & mobile client-side akka-http sessions, with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
 <br>
 
 ## Data Handling
@@ -206,10 +178,6 @@ _Libraries for creating custom parsers_
 
 _Reactive programming libraries (streams, observables...)_
 
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/spring-attic/reactor-scala-extensions">reactor-scala-extensions</a></b> (🥇13 ·  ⭐ 51 · 💀) - A scala extension for Project Reactors Flux and Mono. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
 <br>
 
 ## Development Environment
@@ -232,14 +200,6 @@ _Various tooling libraries that help with the overall Scala programming environm
 
 _Libraries for data analysis, machine learning, and AI_
 
-<details><summary><b><a href="https://github.com/intel/ipex-llm">bigdl</a></b> (🥇22 ·  ⭐ 8.8K · 💤) - Accelerate local LLM inference and finetuning (LLaMA, Mistral,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/intel/ipex-llm) (👨‍💻 120 · 🔀 1.4K · 📥 950 · 📋 3K - 40% open · ⏱️ 28.01.2026):
-
-	```
-	git clone https://github.com/intel-analytics/bigdl
-	```
-</details>
 <br>
 
 ## Big Data
