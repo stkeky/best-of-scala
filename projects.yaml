@@ -76,6 +76,15 @@ labels:
    - label: play
      image: https://www.playframework.com/assets/images/logos/1d627942f0b2f115f8638936a212244a-play_icon_full_color.png
      description: Libraries spawned from or a part of PlayFramework
+   - label: cats
+     image: https://typelevel.org/cats/img/favicon.png
+     description: Projects compatible with Cats or Cats Effect
+   - label: akka
+     image: https://doc.akka.io/libraries/akka-core/2.6/images/favicon-32x32.png
+     description: Projects compatible with Akka
+   - label: pekko
+     image: https://pekko.apache.org/assets/images/pekko_favicon.png
+     description: Projects compatible with Apache Pekko
    - label: scalajs
      image: https://www.scala-js.org/assets/img/scala-js-logo.svg
      description: Projects compatible with Scala.js
@@ -141,7 +150,7 @@ projects:
       github_id: sksamuel/elastic4s
       maven_id: com.sksamuel.elastic4s:elastic4s_2.13
       category: db-clients
-      labels: [scala3]
+      labels: [scala3, cats, akka, pekko]
     - name: scalikejdbc
       github_id: scalikejdbc/scalikejdbc
       maven_id: org.scalikejdbc:scalikejdbc_2.13
@@ -161,7 +170,7 @@ projects:
       github_id: circe/circe
       maven_id: io.circe:circe-core_2.13
       category: json
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: spray-json
       github_id: spray/spray-json
       maven_id: io.spray:spray-json_2.13
@@ -176,6 +185,7 @@ projects:
     - name: scala-jsonapi
       github_id: scala-jsonapi/scala-jsonapi
       category: json
+      labels: [akka]
     - name: play-json
       github_id: playframework/play-json
       category: json
@@ -206,7 +216,7 @@ projects:
     - name: diffson
       github_id: gnieh/diffson
       category: json
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: borer
       github_id: sirthias/borer
       category: json
@@ -221,7 +231,7 @@ projects:
       labels: [scala3, scalajs]
     - name: sangria
       github_id: sangria-graphql/sangria
-      labels: [scala3]
+      labels: [scala3, cats]
     - name: scala-forklift
       github_id: lastland/scala-forklift
       category: db-clients
@@ -254,29 +264,34 @@ projects:
     - name: scruid
       github_id: ing-bank/scruid
       category: db-clients
+      labels: [akka]
     - name: skunk
       github_id: typelevel/skunk
       category: db-clients
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: pulsar4s
       github_id: CleverCloud/pulsar4s
       category: db-clients
-      labels: [scala3]
+      labels: [scala3, cats, akka, pekko]
     - name: etcd4s
       github_id: mingchuno/etcd4s
       category: db-clients
+      labels: [akka]
     - name: akka-persistence-gcp-datastore
       github_id: innFactory/akka-persistence-gcp-datastore
       category: db-clients
+      labels: [akka]
     - name: couchdb-scala
       github_id: beloglazov/couchdb-scala
       category: db-clients
     - name: scredis
       github_id: Livestream/scredis
       category: db-clients
+      labels: [akka]
     - name: ReactiveCouchbase-rs-core
       github_id: ReactiveCouchbase/ReactiveCouchbase-rs-core
       category: db-clients
+      labels: [akka]
     - name: scala-activerecord
       github_id: aselab/scala-activerecord
       category: db-clients
@@ -287,24 +302,26 @@ projects:
     - name: rediscala
       github_id: etaty/rediscala
       category: db-clients
+      labels: [akka]
     - name: neotypes
       github_id: neotypes/neotypes
       category: db-clients
+      labels: [cats, akka, pekko]
     - name: scanamo
       github_id: scanamo/scanamo
       category: db-clients
-      labels: [scala3]
+      labels: [scala3, cats, pekko]
     - name: molecule
       github_id: scalamolecule/molecule
       category: db-clients
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats, pekko]
     - name: morpheus
       github_id: outworkers/morpheus
       category: db-clients
     - name: doobie
       github_id: tpolecat/doobie
       category: db-clients
-      labels: [scala3]
+      labels: [scala3, cats]
     - name: quill
       github_id: zio/zio-quill
       category: db-clients
@@ -328,17 +345,18 @@ projects:
     - name: clickhouse-scala-client
       github_id: crobox/clickhouse-scala-client
       category: db-clients
+      labels: [pekko]
     - name: scala-redis
       github_id: debasishg/scala-redis
       category: db-clients
     - name: ReactiveMongo
       github_id: ReactiveMongo/ReactiveMongo
       category: db-clients
-      labels: [scala3]
+      labels: [scala3, akka, pekko]
     - name: laserdisc
       github_id: laserdisc-io/laserdisc
       category: db-clients
-      labels: [scalajs]
+      labels: [scalajs, cats]
     - name: squeryl
       github_id: squeryl/squeryl
       category: db-clients
@@ -364,6 +382,7 @@ projects:
     - name: xitrum
       github_id: xitrum-framework/xitrum
       category: web-frameworks
+      labels: [akka]
     - name: pagelets
       github_id: splink/pagelets
       category: web-frameworks
@@ -384,6 +403,7 @@ projects:
     - name: colossus
       github_id: tumblr/colossus
       category: web-frameworks
+      labels: [akka]
     - name: cask
       github_id: com-lihaoyi/cask
       category: web-frameworks
@@ -394,7 +414,7 @@ projects:
     - name: scalajs-react
       github_id: japgolly/scalajs-react
       category: scala-js
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: chaos
       github_id: mesosphere/chaos
       category: web-frameworks
@@ -410,11 +430,11 @@ projects:
       github_id: playframework/playframework
       maven_id: com.typesafe.play:play_3
       category: web-frameworks
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, pekko]
     - name: korolev
       github_id: fomkin/korolev
       category: web-frameworks
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats, akka]
     - name: analogweb-scala
       github_id: analogweb/analogweb-scala
       category: web-frameworks
@@ -429,7 +449,7 @@ projects:
     - name: spata
       github_id: fingo/spata
       category: csv-yaml
-      labels: [scala3]
+      labels: [scala3, cats]
     - name: scala-csv
       github_id: tototoshi/scala-csv
       category: csv-yaml
@@ -437,11 +457,11 @@ projects:
     - name: kantan.csv
       github_id: nrinaudo/kantan.csv
       category: csv-yaml
-      labels: [scalajs]
+      labels: [scalajs, cats]
     - name: laika
       github_id: typelevel/Laika
       category: csv-yaml
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: mill
       github_id: com-lihaoyi/mill
       category: development-cycle
@@ -589,7 +609,7 @@ projects:
     - name: freestyle
       github_id: frees-io/freestyle
       category: toolkits
-      labels: [scalajs]
+      labels: [scalajs, cats, akka]
     - name: cassovary
       github_id: twitter/cassovary
       category: toolkits
@@ -611,14 +631,14 @@ projects:
     - name: eff
       github_id: atnos-org/eff
       category: toolkits
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: enableIf.scala
       github_id: ThoughtWorksInc/enableIf.scala
       category: toolkits
     - name: enumeratum
       github_id: lloydmeta/enumeratum
       category: toolkits
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: scala-logging
       github_id: lightbend-labs/scala-logging
       category: logging
@@ -626,7 +646,7 @@ projects:
     - name: Monocle
       github_id: optics-dev/monocle
       category: toolkits
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: async
       github_id: scala/scala-async
       category: toolkits
@@ -661,7 +681,7 @@ projects:
     - name: scribe
       github_id: outr/scribe
       category: toolkits
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: scala-records
       github_id: scala-records/scala-records
       category: toolkits
@@ -693,7 +713,7 @@ projects:
     - name: refined
       github_id: fthomas/refined
       category: toolkits
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: Freasy-Monad
       github_id: Thangiee/Freasy-Monad
       category: toolkits
@@ -708,7 +728,7 @@ projects:
     - name: cats
       github_id: typelevel/cats
       category: toolkits
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: scalismo
       github_id: unibas-gravis/scalismo
       category: media
@@ -723,6 +743,7 @@ projects:
     - name: chromaprint.scala
       github_id: mgdigital/chromaprint.scala
       category: media
+      labels: [cats]
     - name: scrimage
       github_id: sksamuel/scrimage
       category: media
@@ -735,10 +756,11 @@ projects:
     - name: scaldi
       github_id: scaldi/scaldi
       category: di
+      labels: [akka]
     - name: izumi
       github_id: 7mind/izumi
       category: di
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: sclasner
       github_id: xitrum-framework/sclasner
       category: di
@@ -767,14 +789,14 @@ projects:
     - name: tapir
       github_id: softwaremill/tapir
       category: http
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats, akka, pekko]
     - name: jefe
       github_id: outr/jefe
       category: http
     - name: play-ws
       github_id: playframework/play-ws
       category: http
-      labels: [scala3, play]
+      labels: [scala3, play, pekko]
     - name: requests-scala
       github_id: com-lihaoyi/requests-scala
       category: http
@@ -782,16 +804,18 @@ projects:
     - name: http4s
       github_id: http4s/http4s
       category: http
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: scalaxb
       github_id: eed3si9n/scalaxb
       category: http
     - name: lolhttp
       github_id: criteo/lolhttp
       category: http
+      labels: [cats]
     - name: finch
       github_id: finagle/finch
       category: http
+      labels: [cats]
     - name: roshttp
       github_id: hmil/roshttp
       category: http
@@ -799,15 +823,15 @@ projects:
     - name: endpoints4s
       github_id: endpoints4s/endpoints4s
       category: http
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, pekko]
     - name: akka-http
       github_id: akka/akka-http
       category: http
-      labels: [scala3]
+      labels: [scala3, akka]
     - name: sttp
       github_id: softwaremill/sttp
       category: http
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats, akka, pekko]
     - name: reboot
       github_id: dispatch/reboot
       category: http
@@ -845,7 +869,7 @@ projects:
     - name: weaver-test
       github_id: disneystreaming/weaver-test
       category: test
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: testcontainers-scala
       github_id: testcontainers/testcontainers-scala
       category: test
@@ -857,6 +881,7 @@ projects:
     - name: mockito-scala
       github_id: mockito/mockito-scala
       category: test
+      labels: [cats]
     - name: scalacheck
       github_id: typelevel/scalacheck
       category: test
@@ -868,6 +893,7 @@ projects:
     - name: cornichon
       github_id: agourlay/cornichon
       category: test
+      labels: [cats]
     - name: scalamock
       github_id: paulbutcher/scalamock
       category: test
@@ -881,9 +907,10 @@ projects:
       category: test
     - name: akka-quartz-scheduler
       github_id: enragedginger/akka-quartz-scheduler
-      labels: [scala3]
+      labels: [scala3, akka]
     - name: op-rabbit
       github_id: spingo/op-rabbit
+      labels: [akka]
     - name: scaloid
       github_id: pocorall/scaloid
     - name: scala-xgettext
@@ -903,13 +930,15 @@ projects:
       github_id: nbronson/scala-stm
     - name: figlet4s
       github_id: colofabrix/figlet4s
+      labels: [cats]
     - name: service-chassis
       github_id: allawala/service-chassis
     - name: fs2-aws
       github_id: laserdisc-io/fs2-aws
-      labels: [scala3]
+      labels: [scala3, cats]
     - name: eclair
       github_id: acinq/eclair
+      labels: [akka]
     - name: google-api-scala
       github_id: eckerdcollege/google-api-scala
     - name: mailgun4s
@@ -947,9 +976,10 @@ projects:
       labels: [scala3, scalajs]
     - name: aws4s
       github_id: aws4s/aws4s
+      labels: [cats]
     - name: pureconfig
       github_id: pureconfig/pureconfig
-      labels: [scala3]
+      labels: [scala3, cats, akka, pekko]
     - name: aws-request-signer
       github_id: ticofab/aws-request-signer
       category: sec
@@ -969,17 +999,18 @@ projects:
     - name: tsec
       github_id: jmcardon/tsec
       category: sec
-      labels: [scala3]
+      labels: [scala3, cats]
     - name: aegis-kms
       github_id: sharma-bhaskar/aegis-kms
       category: sec
-      labels: [scala3]
+      labels: [scala3, pekko]
     - name: play-pac4j
       github_id: pac4j/play-pac4j
       category: sec
     - name: akka-http-session
       github_id: softwaremill/akka-http-session
       category: sec
+      labels: [akka, pekko]
     - name: play-googleauth
       github_id: guardian/play-googleauth
       category: sec
@@ -994,7 +1025,7 @@ projects:
       github_id: scalafiddle/scalafiddle-editor
     - name: skuber
       github_id: hagay3/skuber
-      labels: [scala3]
+      labels: [scala3, pekko]
     - name: scowl
       github_id: phenoscape/scowl
       labels: [scala3]
@@ -1059,7 +1090,7 @@ projects:
       github_id: locationtech/geotrellis
     - name: decline
       github_id: bkirwi/decline
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: rtree2d
       github_id: plokhotnyuk/rtree2d
       labels: [scala3, scalajs]
@@ -1072,7 +1103,7 @@ projects:
       github_id: locationtech/sfcurve
     - name: xs4s
       github_id: scalawilliam/xs4s
-      labels: [scala3]
+      labels: [scala3, cats]
     - name: scallop
       github_id: scallop/scallop
       labels: [scala3, scalajs]
@@ -1083,12 +1114,13 @@ projects:
       labels: [scala3]
     - name: franklin
       github_id: azavea/franklin
+      labels: [cats]
     - name: mainargs
       github_id: com-lihaoyi/mainargs
       labels: [scala3, scalajs]
     - name: stac4s
       github_id: stac-utils/stac4s
-      labels: [scalajs]
+      labels: [scalajs, cats]
     - name: scallion
       github_id: epfl-lara/scallion
       category: parsers
@@ -1107,11 +1139,11 @@ projects:
     - name: atto
       github_id: tpolecat/atto
       category: parsers
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: cats-parse
       github_id: typelevel/cats-parse
       category: parsers
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: scalajs-router
       github_id: sake92/scalajs-router
       category: env
@@ -1197,6 +1229,7 @@ projects:
     - name: synapsegrid
       github_id: primetalk/synapsegrid
       category: reactive
+      labels: [akka]
     - name: wire-signals
       github_id: wireapp/wire-signals
       category: reactive
@@ -1204,7 +1237,7 @@ projects:
     - name: iteratee
       github_id: travisbrown/iteratee
       category: reactive
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: reactors
       github_id: storm-enroute/reactors
       category: reactive
@@ -1214,7 +1247,7 @@ projects:
     - name: monix
       github_id: monix/monix
       category: reactive
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: rxscala
       github_id: reactivex/rxscala
       category: reactive
@@ -1224,7 +1257,7 @@ projects:
     - name: fs2
       github_id: typelevel/fs2
       category: reactive
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: twirl
       github_id: playframework/twirl
       category: templating
@@ -1246,12 +1279,15 @@ projects:
     - name: curiodb
       github_id: stephenmcd/curiodb
       category: distributed
+      labels: [akka]
     - name: annette
       github_id: annetteplatform/annette
       category: distributed
+      labels: [akka]
     - name: lagom
       github_id: lagom/lagom
       category: distributed
+      labels: [akka]
     - name: reactors
       github_id: reactors-io/reactors
       category: distributed
@@ -1259,14 +1295,15 @@ projects:
     - name: glokka
       github_id: xitrum-framework/glokka
       category: distributed
+      labels: [akka]
     - name: poppet
       github_id: yakivy/poppet
       category: distributed
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: akka
       github_id: akka/akka
       category: distributed
-      labels: [scala3]
+      labels: [scala3, akka]
     - name: kafka
       github_id: apache/kafka
       category: distributed
@@ -1276,6 +1313,7 @@ projects:
     - name: akka-tracing
       github_id: levkhomich/akka-tracing
       category: distributed
+      labels: [akka]
     - name: parapet
       github_id: parapet-io/parapet
       category: distributed
@@ -1303,13 +1341,14 @@ projects:
     - name: alpakka-kafka
       github_id: akka/alpakka-kafka
       category: bigdata
-      labels: [scala3]
+      labels: [scala3, akka]
     - name: vegas
       github_id: vegas-viz/vegas
       category: bigdata
     - name: nussknacker
       github_id: touk/nussknacker
       category: bigdata
+      labels: [pekko]
     - name: sparta
       github_id: Stratio/sparta
       category: bigdata
@@ -1323,6 +1362,7 @@ projects:
     - name: flink
       github_id: apache/flink
       category: bigdata
+      labels: [pekko]
     - name: spark-notebook
       github_id: spark-notebook/spark-notebook
       category: sci
@@ -1417,7 +1457,7 @@ projects:
     - name: scalajs-react
       github_id: japgolly/scalajs-react
       category: scala-js
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
     - name: scalajs-bundler
       github_id: scalacenter/scalajs-bundler
       category: scala-js
@@ -1437,7 +1477,7 @@ projects:
       github_id: cequence-io/openai-scala-client
       maven_id: io.cequence:openai-scala-client_2.13
       category: sci
-      labels: [scala3]
+      labels: [scala3, akka, pekko]
     - name: sttp-oauth2
       github_id: ocadotechnology/sttp-oauth2
       maven_id: com.ocadotechnology:sttp-oauth2_2.13
@@ -1445,11 +1485,11 @@ projects:
     - name: pekko-http
       github_id: apache/incubator-pekko-http
       category: http
-      labels: [scala3]
+      labels: [scala3, pekko]
     - name: pekko
       github_id: apache/incubator-pekko
       category: distributed
-      labels: [scala3]
+      labels: [scala3, pekko]
     - name: spoiwo
       github_id: norbert-radyk/spoiwo
       category: csv-yaml
@@ -1468,6 +1508,7 @@ projects:
     - name: Remora
       github_id: zalando-incubator/remora
       category: distributed
+      labels: [akka]
     - name: sharaf
       github_id: sake92/sharaf
       category: web-frameworks
@@ -1483,4 +1524,4 @@ projects:
     - name: ldbc
       github_id: takapi327/ldbc
       category: db-clients
-      labels: [scala3, scalajs]
+      labels: [scala3, scalajs, cats]
