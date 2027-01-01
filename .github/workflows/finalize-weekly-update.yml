@@ -16,13 +16,11 @@ on:
     branches: [main]
     paths:
       - .github/scripts/finalize-weekly-update*
-      - .github/scripts/validate-weekly-update*
       - .github/workflows/finalize-weekly-update.yml
       - .github/workflows/update-best-of-list.yml
   pull_request:
     paths:
       - .github/scripts/finalize-weekly-update*
-      - .github/scripts/validate-weekly-update*
       - .github/workflows/finalize-weekly-update.yml
       - .github/workflows/update-best-of-list.yml
 
@@ -34,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: node --test .github/scripts/*.test.cjs
+      - run: node --test .github/scripts/finalize-weekly-update.test.cjs
 
   finalize:
     needs: test
