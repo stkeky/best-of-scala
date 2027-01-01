@@ -47,11 +47,17 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: update-best-of-list
-        uses: best-of-lists/best-of-update-action@v0.8.5
+      - uses: actions/setup-python@v6
         with:
-          libraries_key: ${{ secrets.LIBRARIES_KEY }}
-          github_key: ${{ secrets.GITHUB_TOKEN }}
+          python-version: "3.12"
+      - name: Install the Scala generator
+        run: python -m pip install git+https://github.com/stkeky/best-of-generator.git@f24062315a545ab5f7da5194de387a26934dc0c6
+      - name: Generate the weekly snapshot
+        env:
+          GITHUB_API_KEY: ${{ github.token }}
+        run: best-of generate projects.yaml
+      - name: Check project coverage before committing
+        run: node .github/scripts/validate-weekly-update.cjs
       - name: push-update
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
