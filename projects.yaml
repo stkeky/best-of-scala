@@ -966,6 +966,10 @@ projects:
       github_id: jmcardon/tsec
       category: sec
       labels: [scala3]
+    - name: aegis-kms
+      github_id: sharma-bhaskar/aegis-kms
+      category: sec
+      labels: [scala3]
     - name: play-pac4j
       github_id: pac4j/play-pac4j
       category: sec
